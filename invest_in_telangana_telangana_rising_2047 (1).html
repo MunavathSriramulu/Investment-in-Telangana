@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invest in Telangana | Telangana Rising 2047 — Sovereign Investment Portal</title>
+  <meta name="description" content="Official-grade investment intelligence portal for Telangana Rising 2047: $3 Trillion Economy Roadmap, CURE-PURE-RARE Spatial Masterplan, Industrial Policy 2.0 (2027-31), and TG-iPASS ROI Simulator." />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: {
+              950: '#060913',
+              900: '#0B1120',
+              850: '#0F172A',
+              800: '#162033',
+            },
+            saffron: {
+              400: '#FBBF24',
+              500: '#F59E0B',
+              600: '#D97706',
+            },
+            emeraldGrowth: {
+              400: '#34D399',
+              500: '#10B981',
+              600: '#059669',
+            },
+            cyanRoyal: {
+              400: '#38BDF8',
+              500: '#0EA5E9',
+              600: '#0284C7',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #060913;
+      color: #F8FAFC;
+    }
+
+    /* Architectural Blueprint Grid Overlay */
+    .blueprint-grid {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+    }
+
+    /* Glassmorphic Card Surface */
+    .glass-panel {
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+    }
+
+    .glass-panel-hover {
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .glass-panel-hover:hover {
+      border-color: rgba(56, 189, 248, 0.45);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 36px -12px rgba(6, 9, 19, 0.9), 0 0 24px -6px rgba(56, 189, 248, 0.15);
+    }
+
+    /* Infinite Policy Ticker Marquee */
+    @keyframes tickerScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-ticker {
+      display: flex;
+      width: max-content;
+      animation: tickerScroll 42s linear infinite;
+    }
+    .animate-ticker:hover {
+      animation-play-state: paused;
+    }
+
+    /* Custom Precision Range Sliders */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #F59E0B 0%, #38BDF8 50%, #10B981 100%);
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      margin-top: -7px;
+      height: 20px;
+      width: 20px;
+      border-radius: 50%;
+      background: #060913;
+      border: 3px solid #38BDF8;
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.8);
+      transition: transform 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.18);
+    }
+
+    /* Interactive SVG Zone Ring Pulse */
+    .zone-ring {
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .zone-ring:hover {
+      filter: brightness(1.25);
+    }
+
+    /* Print Styles for Investor Dossier Summary */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      header, .no-print, #policy-ticker-bar {
+        display: none !important;
+      }
+      .glass-panel {
+        background: #f8fafc !important;
+        border: 1px solid #cbd5e1 !important;
+        color: #0f172a !important;
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-saffron-500 selection:text-obsidian-950 overflow-x-hidden">
+
+  <!-- TOP LIVE POLICY & SUMMIT TICKER -->
+  <div id="policy-ticker-bar" class="bg-obsidian-900 border-b border-slate-800/90 text-xs py-2 overflow-hidden relative z-50">
+    <div class="flex items-center">
+      <div class="shrink-0 bg-obsidian-950 px-3 sm:px-4 py-0.5 border-r border-slate-800 flex items-center gap-2 z-10">
+        <span class="w-2 h-2 rounded-full bg-emeraldGrowth-400 animate-ping"></span>
+        <span class="font-mono font-bold uppercase tracking-wider text-saffron-400 text-[11px]">DEC 2026 BRIEF</span>
+      </div>
+      <div class="overflow-hidden flex-1">
+        <div class="animate-ticker flex items-center gap-10 font-mono text-[11px] sm:text-xs text-slate-300">
+          <span class="flex items-center gap-2"><span class="text-emeraldGrowth-400 font-bold">●</span> Industrial Policy 2.0 (2027–31) Targets ₹6.30 Lakh Cr Investments &amp; 11.4 Lakh Skilled Jobs</span>
+          <span class="flex items-center gap-2"><span class="text-cyanRoyal-400 font-bold">●</span> Bharat Future City Global Summit Dec 2026: 765 Sq. Km Net-Zero AI &amp; Clean-Tech Hub</span>
+          <span class="flex items-center gap-2"><span class="text-saffron-400 font-bold">●</span> TG-iPASS Statutory 15-Day Deemed Approval Guarantee for Mega Projects</span>
+          <span class="flex items-center gap-2"><span class="text-emeraldGrowth-400 font-bold">●</span> "Meet-or-Beat" Tailor-Made Incentive Policy Active for Anchor &amp; Semiconductor Investors</span>
+          <span class="flex items-center gap-2"><span class="text-cyanRoyal-400 font-bold">●</span> 20 GW Clean &amp; Green Energy Policy: 100% Electricity Duty &amp; Wheeling Rebates</span>
+          <!-- Duplicate set for seamless loop -->
+          <span class="flex items-center gap-2"><span class="text-emeraldGrowth-400 font-bold">●</span> Industrial Policy 2.0 (2027–31) Targets ₹6.30 Lakh Cr Investments &amp; 11.4 Lakh Skilled Jobs</span>
+          <span class="flex items-center gap-2"><span class="text-cyanRoyal-400 font-bold">●</span> Bharat Future City Global Summit Dec 2026: 765 Sq. Km Net-Zero AI &amp; Clean-Tech Hub</span>
+          <span class="flex items-center gap-2"><span class="text-saffron-400 font-bold">●</span> TG-iPASS Statutory 15-Day Deemed Approval Guarantee for Mega Projects</span>
+          <span class="flex items-center gap-2"><span class="text-emeraldGrowth-400 font-bold">●</span> "Meet-or-Beat" Tailor-Made Incentive Policy Active for Anchor &amp; Semiconductor Investors</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY GLASSMORPHIC NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-obsidian-950/85 backdrop-blur-xl border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand Identity -->
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-saffron-500 via-amber-600 to-emeraldGrowth-500 p-[1px] shadow-lg shadow-saffron-500/20">
+            <div class="w-full h-full bg-obsidian-950 rounded-[11px] flex items-center justify-center font-display font-extrabold text-base text-saffron-400 group-hover:text-white transition-colors">
+              TG
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-display font-extrabold text-base sm:text-lg tracking-tight text-white">Invest in Telangana</span>
+              <span class="hidden sm:inline-block px-1.5 py-0.5 text-[10px] font-mono font-bold rounded bg-cyanRoyal-500/15 text-cyanRoyal-400 border border-cyanRoyal-500/30">2047</span>
+            </div>
+            <p class="text-[11px] font-mono tracking-wider uppercase text-slate-400">Telangana Rising Intelligence Portal</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+          <a href="#trajectory" class="hover:text-cyanRoyal-400 transition-colors">GDP Trajectory</a>
+          <a href="#masterplan" class="hover:text-cyanRoyal-400 transition-colors">CURE–PURE–RARE</a>
+          <a href="#sectors" class="hover:text-cyanRoyal-400 transition-colors">Mega-Clusters</a>
+          <a href="#simulator" class="hover:text-cyanRoyal-400 transition-colors">ROI Simulator</a>
+          <a href="#roadmap" class="hover:text-cyanRoyal-400 transition-colors">TG-iPASS Roadmap</a>
+        </nav>
+
+        <!-- Action CTAs -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button onclick="openCallbackModal('General Investment Dossier')" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-200 bg-obsidian-800 hover:bg-slate-800 border border-slate-700/80 transition-all">
+            <i data-lucide="file-text" class="w-4 h-4 text-saffron-400"></i>
+            Get Dossier
+          </button>
+          <a href="#simulator" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-obsidian-950 bg-gradient-to-r from-saffron-400 to-amber-500 hover:from-saffron-300 hover:to-amber-400 shadow-lg shadow-saffron-500/20 transition-all">
+            <i data-lucide="calculator" class="w-4 h-4"></i>
+            <span class="hidden xs:inline">Incentive</span> Simulator
+          </a>
+          <button id="mobile-menu-toggle" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-xl bg-obsidian-800 border border-slate-700 text-slate-200">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" class="hidden lg:hidden bg-obsidian-900 border-t border-slate-800 px-4 py-4 space-y-2">
+      <a href="#trajectory" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-obsidian-800">GDP Trajectory ($200B → $3T)</a>
+      <a href="#masterplan" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-obsidian-800">CURE–PURE–RARE Spatial Masterplan</a>
+      <a href="#sectors" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-obsidian-800">Industrial Policy 2.0 Mega-Clusters</a>
+      <a href="#simulator" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-obsidian-800">TG-iPASS ROI &amp; Subsidy Simulator</a>
+      <a href="#roadmap" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-obsidian-800">4-Stage Investor Onboarding</a>
+      <button onclick="openCallbackModal('General Investment Dossier')" class="w-full mt-2 flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-obsidian-800 border border-slate-700 text-saffron-400">
+        <i data-lucide="file-text" class="w-4 h-4"></i> Request Investment Dossier
+      </button>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION & INTERACTIVE GDP TRAJECTORY -->
+  <section id="top" class="relative pt-12 pb-20 sm:pt-20 sm:pb-28 blueprint-grid border-b border-slate-800/80 overflow-hidden">
+    <!-- Ambient Glows -->
+    <div class="absolute -top-40 left-1/4 w-[32rem] h-[32rem] bg-cyanRoyal-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute top-20 -right-24 w-[28rem] h-[28rem] bg-saffron-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Hero Narrative -->
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-obsidian-800/90 border border-saffron-500/30 text-xs font-mono text-saffron-400 mb-6">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            <span>SOVEREIGN INVESTMENT DESK &bull; HYDERABAD, INDIA</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.4rem] tracking-tight leading-[1.08] text-white mb-6">
+            Telangana Rising 2047: <br class="hidden sm:inline" />
+            <span class="bg-gradient-to-r from-saffron-400 via-cyanRoyal-400 to-emeraldGrowth-400 bg-clip-text text-transparent">
+              India’s Next $3 Trillion Growth Engine
+            </span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mb-8">
+            Architecting Asia’s premier destination for <strong class="text-white">AI infrastructure, Global Capability Centers, Life Sciences, Semiconductors, and China+1 Manufacturing</strong>—backed by statutory 15-day deemed approvals and the <span class="text-cyanRoyal-400 font-semibold">Meet-or-Beat</span> bespoke incentive framework.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="#simulator" class="px-6 py-3.5 rounded-xl font-bold text-sm sm:text-base text-obsidian-950 bg-gradient-to-r from-saffron-400 to-amber-500 hover:from-saffron-300 hover:to-amber-400 shadow-lg shadow-saffron-500/25 flex items-center gap-2 transition-all">
+              <span>Simulate Project Subsidies</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <button onclick="openCallbackModal('TGIIC Land & Desk Callback')" class="px-6 py-3.5 rounded-xl font-semibold text-sm sm:text-base text-white bg-obsidian-800/90 hover:bg-slate-800 border border-slate-700 hover:border-cyanRoyal-400/50 flex items-center gap-2 transition-all">
+              <i data-lucide="map-pin" class="w-4 h-4 text-emeraldGrowth-400"></i>
+              <span>Request TGIIC Land Bank</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Interactive GDP Trajectory Card -->
+        <div id="trajectory" class="lg:col-span-5 glass-panel rounded-3xl p-6 sm:p-7 shadow-2xl border border-slate-700/70">
+          <div class="flex items-center justify-between gap-2 pb-4 border-b border-slate-800">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-wider text-cyanRoyal-400 block">MACROECONOMIC TERMINAL</span>
+              <h2 class="font-display font-bold text-lg text-white">SGDP &amp; Hyderabad C-GDP Trajectory</h2>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg bg-emeraldGrowth-500/15 border border-emeraldGrowth-500/30 text-emeraldGrowth-400 font-mono text-xs font-bold">
+              15x EXPANSION
+            </span>
+          </div>
+
+          <!-- Horizon Selector Pills -->
+          <div class="grid grid-cols-3 gap-2 my-4 bg-obsidian-950/90 p-1.5 rounded-xl border border-slate-800" role="tablist">
+            <button onclick="setTrajectoryHorizon('2026')" id="btn-horizon-2026" class="horizon-btn py-2 px-2 rounded-lg font-mono text-xs font-bold text-slate-400 hover:text-white transition-all">
+              2026 Base
+            </button>
+            <button onclick="setTrajectoryHorizon('2034')" id="btn-horizon-2034" class="horizon-btn py-2 px-2 rounded-lg font-mono text-xs font-bold text-slate-400 hover:text-white transition-all">
+              2034 ($1T)
+            </button>
+            <button onclick="setTrajectoryHorizon('2047')" id="btn-horizon-2047" class="horizon-btn active py-2 px-2 rounded-lg font-mono text-xs font-bold bg-cyanRoyal-500/20 text-cyanRoyal-400 border border-cyanRoyal-500/40 transition-all">
+              2047 ($3T)
+            </button>
+          </div>
+
+          <!-- Dynamic Horizon Readout -->
+          <div class="grid grid-cols-2 gap-3 mb-5">
+            <div class="p-3.5 rounded-2xl bg-obsidian-950/80 border border-slate-800">
+              <span class="text-[11px] font-mono text-slate-400 block">TELANGANA SGDP</span>
+              <span id="readout-sgdp" class="font-mono text-2xl sm:text-3xl font-extrabold text-saffron-400 mt-0.5 block">$3.00 T</span>
+              <span id="readout-sgdp-sub" class="text-[11px] text-emeraldGrowth-400 font-mono">Centenary Target</span>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-obsidian-950/80 border border-slate-800">
+              <span class="text-[11px] font-mono text-slate-400 block">HYDERABAD C-GDP</span>
+              <span id="readout-cgdp" class="font-mono text-2xl sm:text-3xl font-extrabold text-cyanRoyal-400 mt-0.5 block">$600 B</span>
+              <span id="readout-cgdp-sub" class="text-[11px] text-slate-400 font-mono">From $90B in 2026</span>
+            </div>
+          </div>
+
+          <!-- Interactive SVG Trajectory Curve -->
+          <div class="relative bg-obsidian-950/90 rounded-2xl p-4 border border-slate-800/90">
+            <svg viewBox="0 0 360 145" class="w-full h-auto overflow-visible" aria-label="Telangana SGDP Growth Curve 2026 to 2047">
+              <defs>
+                <linearGradient id="gdpAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35" />
+                  <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0" />
+                </linearGradient>
+                <linearGradient id="gdpLineGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#F59E0B" />
+                  <stop offset="50%" stop-color="#38BDF8" />
+                  <stop offset="100%" stop-color="#10B981" />
+                </linearGradient>
+              </defs>
+              <!-- Horizontal Reference Grid Lines -->
+              <line x1="30" y1="25" x2="340" y2="25" stroke="#1E293B" stroke-dasharray="3 3" />
+              <line x1="30" y1="70" x2="340" y2="70" stroke="#1E293B" stroke-dasharray="3 3" />
+              <line x1="30" y1="115" x2="340" y2="115" stroke="#1E293B" />
+
+              <!-- Y-Axis Labels -->
+              <text x="0" y="28" fill="#64748B" font-family="JetBrains Mono" font-size="9">$3T</text>
+              <text x="0" y="73" fill="#64748B" font-family="JetBrains Mono" font-size="9">$1T</text>
+              <text x="0" y="118" fill="#64748B" font-family="JetBrains Mono" font-size="9">$200B</text>
+
+              <!-- Filled Curve Area -->
+              <path d="M 42 108 Q 125 96, 185 72 T 330 22 L 330 115 L 42 115 Z" fill="url(#gdpAreaGrad)" />
+              <!-- Trajectory Line -->
+              <path d="M 42 108 Q 125 96, 185 72 T 330 22" fill="none" stroke="url(#gdpLineGrad)" stroke-width="3.5" stroke-linecap="round" />
+
+              <!-- Milestone Node 2026 -->
+              <g class="cursor-pointer" onclick="setTrajectoryHorizon('2026')">
+                <circle id="node-2026" cx="42" cy="108" r="6" fill="#060913" stroke="#F59E0B" stroke-width="3" />
+                <text x="42" y="133" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono" font-size="10" font-weight="700">2026</text>
+              </g>
+
+              <!-- Milestone Node 2034 -->
+              <g class="cursor-pointer" onclick="setTrajectoryHorizon('2034')">
+                <circle id="node-2034" cx="185" cy="72" r="6" fill="#060913" stroke="#38BDF8" stroke-width="3" />
+                <text x="185" y="133" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono" font-size="10" font-weight="700">2034</text>
+              </g>
+
+              <!-- Milestone Node 2047 -->
+              <g class="cursor-pointer" onclick="setTrajectoryHorizon('2047')">
+                <circle id="node-2047" cx="330" cy="22" r="8" fill="#10B981" stroke="#ffffff" stroke-width="2.5" />
+                <text x="330" y="133" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono" font-size="10" font-weight="800">2047</text>
+              </g>
+            </svg>
+            <p id="readout-narrative" class="text-xs text-slate-300 mt-2 leading-relaxed">
+              <strong class="text-emeraldGrowth-400">2047 Vision:</strong> Full integration of CURE-PURE-RARE corridors elevates Telangana to a $3T high-income global innovation &amp; green manufacturing economy.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 ANIMATED SOVEREIGN KPI CARDS -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 mt-12">
+        <div class="glass-panel glass-panel-hover rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs font-mono uppercase tracking-wider text-slate-400">Economic Trajectory</span>
+            <i data-lucide="trending-up" class="w-4 h-4 text-saffron-400"></i>
+          </div>
+          <div class="font-mono text-2xl sm:text-3xl font-extrabold text-white">
+            $<span class="kpi-counter" data-target="200">0</span>B &rarr; $<span class="kpi-counter" data-target="3">0</span>T
+          </div>
+          <p class="text-xs text-slate-400 mt-2">SGDP scaling from $200B (2026) to $1T (2034) and $3T by 2047.</p>
+        </div>
+
+        <div class="glass-panel glass-panel-hover rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs font-mono uppercase tracking-wider text-slate-400">TG-iPASS Speed</span>
+            <i data-lucide="zap" class="w-4 h-4 text-emeraldGrowth-400"></i>
+          </div>
+          <div class="font-mono text-2xl sm:text-3xl font-extrabold text-emeraldGrowth-400">
+            <span class="kpi-counter" data-target="15">0</span> Days
+          </div>
+          <p class="text-xs text-slate-400 mt-2">Statutory deemed approval guarantee for Mega &amp; priority industrial projects.</p>
+        </div>
+
+        <div class="glass-panel glass-panel-hover rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs font-mono uppercase tracking-wider text-slate-400">Industrial Land Bank</span>
+            <i data-lucide="layers" class="w-4 h-4 text-cyanRoyal-400"></i>
+          </div>
+          <div class="font-mono text-2xl sm:text-3xl font-extrabold text-cyanRoyal-400">
+            <span class="kpi-counter" data-target="156">0</span>+ Parks
+          </div>
+          <p class="text-xs text-slate-400 mt-2">Plug-and-play TGIIC industrial parks plus 30,000-acre Bharat Future City.</p>
+        </div>
+
+        <div class="glass-panel glass-panel-hover rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs font-mono uppercase tracking-wider text-slate-400">Policy 2.0 Inflow Goal</span>
+            <i data-lucide="landmark" class="w-4 h-4 text-saffron-400"></i>
+          </div>
+          <div class="font-mono text-2xl sm:text-3xl font-extrabold text-saffron-400">
+            ₹<span class="kpi-counter" data-target="6.30" data-decimals="2">0</span>L Cr
+          </div>
+          <p class="text-xs text-slate-400 mt-2">Targeted capital commitments &amp; 11.4 Lakh jobs under Policy 2.0 (2027–31).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. INTERACTIVE CURE – PURE – RARE 3-ZONE SPATIAL MASTERPLAN -->
+  <section id="masterplan" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+      <div class="max-w-3xl">
+        <span class="font-mono text-xs font-bold uppercase tracking-widest text-cyanRoyal-400">SPATIAL ECONOMIC ARCHITECTURE</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">
+          CURE &ndash; PURE &ndash; RARE 3-Zone Masterplan
+        </h2>
+        <p class="text-slate-300 mt-3 text-base">
+          Click any concentric ring on the spatial radar or select a zone tab to inspect Telangana’s masterplanned division of services, China+1 manufacturing, and rural agro-industrial engines.
+        </p>
+      </div>
+
+      <!-- Zone Pill Switcher -->
+      <div class="flex flex-wrap gap-2">
+        <button onclick="selectSpatialZone('cure')" id="pill-cure" class="spatial-pill px-4 py-2.5 rounded-xl font-mono text-xs font-bold bg-cyanRoyal-500/20 text-cyanRoyal-400 border border-cyanRoyal-400 transition-all">
+          01. CURE (Core ORR)
+        </button>
+        <button onclick="selectSpatialZone('pure')" id="pill-pure" class="spatial-pill px-4 py-2.5 rounded-xl font-mono text-xs font-bold bg-obsidian-800 text-slate-300 border border-slate-700 hover:border-saffron-400 transition-all">
+          02. PURE (ORR–RRR)
+        </button>
+        <button onclick="selectSpatialZone('rare')" id="pill-rare" class="spatial-pill px-4 py-2.5 rounded-xl font-mono text-xs font-bold bg-obsidian-800 text-slate-300 border border-slate-700 hover:border-emeraldGrowth-400 transition-all">
+          03. RARE (Statewide)
+        </button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <!-- Left Interactive Concentric Ring Radar SVG -->
+      <div class="lg:col-span-5 glass-panel rounded-3xl p-6 sm:p-8 flex flex-col items-center justify-center relative">
+        <div class="w-full flex items-center justify-between text-[11px] font-mono text-slate-400 mb-2">
+          <span>INTERACTIVE SPATIAL RADAR</span>
+          <span class="text-cyanRoyal-400">CLICK RING TO INSPECT</span>
+        </div>
+
+        <svg viewBox="0 0 380 380" class="w-full max-w-[350px] h-auto select-none" role="img" aria-label="Concentric Spatial Zones CURE, PURE, and RARE">
+          <defs>
+            <radialGradient id="rareGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="65%" stop-color="#10B981" stop-opacity="0.06" />
+              <stop offset="100%" stop-color="#10B981" stop-opacity="0.22" />
+            </radialGradient>
+            <radialGradient id="pureGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.08" />
+              <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.28" />
+            </radialGradient>
+            <radialGradient id="cureGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.38" />
+              <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.16" />
+            </radialGradient>
+          </defs>
+
+          <!-- Crosshair Axes -->
+          <line x1="190" y1="12" x2="190" y2="368" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4" />
+          <line x1="12" y1="190" x2="368" y2="190" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4" />
+
+          <!-- Outer Ring: RARE (State Borders beyond 340km RRR) -->
+          <g onclick="selectSpatialZone('rare')" class="zone-ring">
+            <circle id="svg-ring-rare" cx="190" cy="190" r="172" fill="url(#rareGrad)" stroke="#10B981" stroke-width="2" stroke-dasharray="6 4" />
+            <text x="190" y="36" text-anchor="middle" fill="#34D399" font-family="JetBrains Mono" font-size="11" font-weight="800">RARE ZONE</text>
+            <text x="190" y="50" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono" font-size="9">Beyond 340km RRR &bull; Tier-2 &amp; Agri</text>
+          </g>
+
+          <!-- Middle Ring: PURE (Between 160km ORR & 340km RRR) -->
+          <g onclick="selectSpatialZone('pure')" class="zone-ring">
+            <circle id="svg-ring-pure" cx="190" cy="190" r="118" fill="url(#pureGrad)" stroke="#F59E0B" stroke-width="2.5" />
+            <text x="190" y="92" text-anchor="middle" fill="#FBBF24" font-family="JetBrains Mono" font-size="11" font-weight="800">PURE ZONE</text>
+            <text x="190" y="105" text-anchor="middle" fill="#CBD5E1" font-family="JetBrains Mono" font-size="8.5">ORR–RRR Belt &bull; Future City</text>
+          </g>
+
+          <!-- Inner Core: CURE (Inside 160km ORR) -->
+          <g onclick="selectSpatialZone('cure')" class="zone-ring">
+            <circle id="svg-ring-cure" cx="190" cy="190" r="64" fill="url(#cureGrad)" stroke="#38BDF8" stroke-width="3" />
+            <text x="190" y="185" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans" font-size="14" font-weight="800">CURE</text>
+            <text x="190" y="201" text-anchor="middle" fill="#38BDF8" font-family="JetBrains Mono" font-size="8.5" font-weight="700">160km ORR Core</text>
+            <text x="190" y="213" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono" font-size="8">$600B C-GDP</text>
+          </g>
+
+          <!-- Ratan Tata Radial Road Highlight Vector -->
+          <line x1="234" y1="234" x2="310" y2="310" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" />
+          <circle cx="274" cy="274" r="4.5" fill="#F59E0B" />
+          <text x="282" y="268" fill="#FBBF24" font-family="JetBrains Mono" font-size="8" font-weight="700">Future City</text>
+          <text x="282" y="278" fill="#94A3B8" font-family="JetBrains Mono" font-size="7.5">41.5km Radial Rd</text>
+        </svg>
+
+        <div class="w-full grid grid-cols-3 gap-2 mt-3 pt-3 border-t border-slate-800 text-center font-mono text-[11px]">
+          <div>
+            <span class="text-cyanRoyal-400 font-bold block">160 KM</span>
+            <span class="text-slate-400">ORR Perimeter</span>
+          </div>
+          <div>
+            <span class="text-saffron-400 font-bold block">340 KM</span>
+            <span class="text-slate-400">RRR Expressway</span>
+          </div>
+          <div>
+            <span class="text-emeraldGrowth-400 font-bold block">33 DISTRICTS</span>
+            <span class="text-slate-400">Balanced Growth</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Dynamic Spatial Zone Intelligence Panel -->
+      <div id="spatial-detail-card" class="lg:col-span-7 glass-panel rounded-3xl p-6 sm:p-9 border border-slate-700/70">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. FILTERABLE PRIORITY SECTORS & MEGA-CLUSTER EXPLORER -->
+  <section id="sectors" class="py-20 sm:py-28 bg-obsidian-900/60 border-y border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-saffron-400">INDUSTRIAL POLICY 2.0 (2027–2031)</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">
+            Priority Sectors &amp; Mega-Cluster Explorer
+          </h2>
+          <p class="text-slate-300 mt-2 max-w-2xl text-sm sm:text-base">
+            Explore anchor investments, plug-and-play parks, and 2026 policy milestones across Telangana’s 12+ priority industrial sub-sectors. Click any cluster for a deep-dive brief.
+          </p>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="flex flex-wrap gap-2" id="sector-filter-bar">
+          <button data-cat="all" class="sector-pill active px-3.5 py-2 rounded-xl font-mono text-xs font-bold bg-saffron-500 text-obsidian-950 transition-all">
+            All Sectors
+          </button>
+          <button data-cat="it" class="sector-pill px-3.5 py-2 rounded-xl font-mono text-xs font-bold bg-obsidian-800 text-slate-300 border border-slate-700 hover:border-cyanRoyal-400 transition-all">
+            IT, AI &amp; GCCs
+          </button>
+          <button data-cat="lifesciences" class="sector-pill px-3.5 py-2 rounded-xl font-mono text-xs font-bold bg-obsidian-800 text-slate-300 border border-slate-700 hover:border-emeraldGrowth-400 transition-all">
+            Life Sciences &amp; MedTech
+          </button>
+          <button data-cat="aerospace" class="sector-pill px-3.5 py-2 rounded-xl font-mono text-xs font-bold bg-obsidian-800 text-slate-300 border border-slate-700 hover:border-cyanRoyal-400 transition-all">
+            Aerospace &amp; Defence
+          </button>
+          <button data-cat="ev" class="sector-pill px-3.5 py-2 rounded-xl font-mono text-xs font-bold bg-obsidian-800 text-slate-300 border border-slate-700 hover:border-saffron-400 transition-all">
+            EV, Electronics &amp; Semi
+          </button>
+          <button data-cat="energy" class="sector-pill px-3.5 py-2 rounded-xl font-mono text-xs font-bold bg-obsidian-800 text-slate-300 border border-slate-700 hover:border-emeraldGrowth-400 transition-all">
+            Clean Energy &amp; Infra
+          </button>
+        </div>
+      </div>
+
+      <!-- Sectors Grid -->
+      <div id="sector-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. INTERACTIVE TG-iPASS & INDUSTRIAL POLICY 2.0 ROI & SUBSIDY SIMULATOR -->
+  <section id="simulator" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+      <div class="max-w-3xl">
+        <span class="font-mono text-xs font-bold uppercase tracking-widest text-emeraldGrowth-400">FISCAL MODELING ENGINE</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">
+          TG-iPASS &amp; Policy 2.0 ROI &amp; Subsidy Simulator
+        </h2>
+        <p class="text-slate-300 mt-2 text-base">
+          Configure your project’s Fixed Capital Investment (FCI), sector, ownership profile, and spatial zone to model cumulative subsidies, tax reimbursements, and statutory clearance timelines.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-3 no-print">
+        <button onclick="copySummaryToClipboard()" id="copy-summary-btn" class="px-4 py-2.5 rounded-xl font-mono text-xs font-bold bg-obsidian-800 hover:bg-slate-800 text-cyanRoyal-400 border border-slate-700 flex items-center gap-2 transition-all">
+          <i data-lucide="copy" class="w-4 h-4"></i>
+          <span>Copy Summary</span>
+        </button>
+        <button onclick="window.print()" class="px-4 py-2.5 rounded-xl font-mono text-xs font-bold bg-emeraldGrowth-500/20 hover:bg-emeraldGrowth-500/30 text-emeraldGrowth-400 border border-emeraldGrowth-500/40 flex items-center gap-2 transition-all">
+          <i data-lucide="printer" class="w-4 h-4"></i>
+          <span>Download / Print Summary</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left Inputs Column -->
+      <div class="lg:col-span-5 glass-panel rounded-3xl p-6 sm:p-8 space-y-6">
+        <!-- Fixed Capital Investment Slider + Input -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <label for="fci-number" class="text-sm font-bold text-white">Fixed Capital Investment (FCI)</label>
+            <div class="flex items-center gap-1.5 px-3 py-1 rounded-xl bg-obsidian-950 border border-saffron-500/40">
+              <span class="font-mono text-sm font-bold text-saffron-400">₹</span>
+              <input id="fci-number" type="number" min="1" max="5000" step="1" value="50" class="w-20 bg-transparent text-right font-mono text-base font-extrabold text-white focus:outline-none" />
+              <span class="font-mono text-xs font-bold text-slate-400">Cr</span>
+            </div>
+          </div>
+          <input id="fci-slider" type="range" min="1" max="1000" step="1" value="50" class="w-full my-2" />
+          <div class="flex justify-between font-mono text-[11px] text-slate-400">
+            <span>₹1 Cr (MSME)</span>
+            <span>₹200 Cr (Large)</span>
+            <span>₹1,000+ Cr (Mega)</span>
+          </div>
+        </div>
+
+        <!-- Sector Category Dropdown -->
+        <div>
+          <label for="sim-sector" class="block text-sm font-bold text-white mb-2">Priority Industrial Sector</label>
+          <select id="sim-sector" class="w-full rounded-xl bg-obsidian-950 border border-slate-700 px-4 py-3 text-sm font-medium text-white focus:outline-none focus:border-cyanRoyal-400">
+            <option value="ev">EV, Electronics, Battery &amp; Semiconductors (+5% Booster)</option>
+            <option value="lifesciences">Life Sciences, Pharma &amp; MedTech (+5% Booster)</option>
+            <option value="aerospace">Aerospace, Defence &amp; Precision Engineering (+5% Booster)</option>
+            <option value="it">IT, AI Data Centers &amp; Global Capability Centers</option>
+            <option value="energy">Clean Energy, Green Hydrogen &amp; Agro-Processing</option>
+          </select>
+        </div>
+
+        <!-- Entrepreneur Category Selector -->
+        <div>
+          <span class="block text-sm font-bold text-white mb-2">Entrepreneur / Ownership Profile</span>
+          <div class="grid grid-cols-2 gap-2.5" id="sim-owner-group">
+            <button type="button" data-owner="general" class="owner-btn active p-3 rounded-xl border border-cyanRoyal-400 bg-cyanRoyal-500/15 text-left transition-all">
+              <span class="block text-xs font-bold text-white">General / Corporate</span>
+              <span class="block font-mono text-[11px] text-cyanRoyal-400 mt-0.5">25% Cap Subsidy</span>
+            </button>
+            <button type="button" data-owner="women" class="owner-btn p-3 rounded-xl border border-slate-700 bg-obsidian-950 text-left hover:border-saffron-400 transition-all">
+              <span class="block text-xs font-bold text-white">Women / PwD Led</span>
+              <span class="block font-mono text-[11px] text-saffron-400 mt-0.5">35% Cap Subsidy</span>
+            </button>
+            <button type="button" data-owner="scst" class="owner-btn col-span-2 p-3 rounded-xl border border-slate-700 bg-obsidian-950 text-left hover:border-emeraldGrowth-400 transition-all">
+              <span class="block text-xs font-bold text-white">SC / ST Entrepreneur (T-PRIDE Enhanced)</span>
+              <span class="block font-mono text-[11px] text-emeraldGrowth-400 mt-0.5">Up to 45%–50% Capital Subsidy + Priority Allotment</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Location Zone Selector -->
+        <div>
+          <label for="sim-zone" class="block text-sm font-bold text-white mb-2">Spatial Masterplan Zone</label>
+          <select id="sim-zone" class="w-full rounded-xl bg-obsidian-950 border border-slate-700 px-4 py-3 text-sm font-medium text-white focus:outline-none focus:border-cyanRoyal-400">
+            <option value="pure">PURE Zone (ORR–RRR Belt / Future City / TGIIC Parks)</option>
+            <option value="rare">RARE Zone (Tier-2 Districts: Warangal, Karimnagar, Khammam)</option>
+            <option value="cure">CURE Zone (Inside Hyderabad ORR — IT / GCC / R&amp;D)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Right Live Financial Output Terminal -->
+      <div class="lg:col-span-7 glass-panel rounded-3xl p-6 sm:p-8 border border-cyanRoyal-500/30 shadow-2xl">
+        <!-- Header Status Strip -->
+        <div class="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-slate-800">
+          <div>
+            <span id="sim-tier-badge" class="inline-block px-2.5 py-0.5 rounded font-mono text-[11px] font-bold bg-saffron-500/20 text-saffron-400 border border-saffron-500/30 mb-1">
+              MEDIUM / LARGE ENTERPRISE
+            </span>
+            <h3 class="font-display font-extrabold text-xl sm:text-2xl text-white">Projected Fiscal Incentive Package</h3>
+          </div>
+          <div class="px-4 py-2 rounded-2xl bg-emeraldGrowth-500/15 border border-emeraldGrowth-500/40 text-right">
+            <span class="block font-mono text-[10px] uppercase text-emeraldGrowth-300">TG-iPASS GUARANTEE</span>
+            <span id="sim-approval-sla" class="font-mono text-sm sm:text-base font-extrabold text-emeraldGrowth-400">15 Days Deemed</span>
+          </div>
+        </div>
+
+        <!-- Primary Cumulative Benefit KPI -->
+        <div class="my-6 p-5 sm:p-6 rounded-2xl bg-obsidian-950/90 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span class="font-mono text-xs text-slate-400 block">CUMULATIVE ESTIMATED INCENTIVES (5–7 YRS)</span>
+            <div class="flex items-baseline gap-3 mt-1">
+              <span id="sim-total-benefit" class="font-mono text-3xl sm:text-5xl font-extrabold text-emeraldGrowth-400">₹26.25 Cr</span>
+              <span id="sim-roi-pct" class="font-mono text-sm font-bold text-cyanRoyal-400">(52.5% of FCI)</span>
+            </div>
+          </div>
+          <div class="text-left sm:text-right font-mono text-xs text-slate-400">
+            <span class="block text-saffron-400 font-bold">Meet-or-Beat Eligible</span>
+            <span>Tailor-made Mega Package</span>
+          </div>
+        </div>
+
+        <!-- Visual Breakdown Bar Chart -->
+        <div class="space-y-4 mb-6">
+          <!-- Bar 1: Capital Subsidy -->
+          <div>
+            <div class="flex justify-between text-xs font-mono mb-1.5">
+              <span class="text-slate-300">1. Capital Investment Subsidy <span id="lbl-cap-rate" class="text-saffron-400">(25% FCI)</span></span>
+              <span id="val-cap-sub" class="font-bold text-white">₹7.50 Cr</span>
+            </div>
+            <div class="w-full h-2.5 bg-obsidian-950 rounded-full overflow-hidden border border-slate-800">
+              <div id="bar-cap-sub" class="h-full bg-gradient-to-r from-saffron-500 to-amber-400 rounded-full transition-all duration-300" style="width: 35%"></div>
+            </div>
+          </div>
+
+          <!-- Bar 2: Net SGST Reimbursement -->
+          <div>
+            <div class="flex justify-between text-xs font-mono mb-1.5">
+              <span class="text-slate-300">2. Net SGST Reimbursement <span class="text-cyanRoyal-400">(75%–100% over 5–7 Yrs)</span></span>
+              <span id="val-sgst-sub" class="font-bold text-white">₹15.00 Cr</span>
+            </div>
+            <div class="w-full h-2.5 bg-obsidian-950 rounded-full overflow-hidden border border-slate-800">
+              <div id="bar-sgst-sub" class="h-full bg-gradient-to-r from-cyanRoyal-500 to-sky-400 rounded-full transition-all duration-300" style="width: 55%"></div>
+            </div>
+          </div>
+
+          <!-- Bar 3: 100% Stamp Duty Reimbursement -->
+          <div>
+            <div class="flex justify-between text-xs font-mono mb-1.5">
+              <span class="text-slate-300">3. Stamp &amp; Land Registration Duty <span class="text-emeraldGrowth-400">(100% Refund)</span></span>
+              <span id="val-stamp-sub" class="font-bold text-white">₹1.75 Cr</span>
+            </div>
+            <div class="w-full h-2.5 bg-obsidian-950 rounded-full overflow-hidden border border-slate-800">
+              <div id="bar-stamp-sub" class="h-full bg-gradient-to-r from-emeraldGrowth-500 to-teal-400 rounded-full transition-all duration-300" style="width: 15%"></div>
+            </div>
+          </div>
+
+          <!-- Bar 4: Power Tariff Subvention -->
+          <div>
+            <div class="flex justify-between text-xs font-mono mb-1.5">
+              <span class="text-slate-300">4. Power Tariff Subvention <span class="text-purple-400">(₹1.00–₹1.50 / Unit Rebate)</span></span>
+              <span id="val-power-sub" class="font-bold text-white">₹2.00 Cr</span>
+            </div>
+            <div class="w-full h-2.5 bg-obsidian-950 rounded-full overflow-hidden border border-slate-800">
+              <div id="bar-power-sub" class="h-full bg-gradient-to-r from-indigo-500 to-purple-400 rounded-full transition-all duration-300" style="width: 18%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-obsidian-950/70 border border-slate-800/90 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <p class="text-[11px] text-slate-400 leading-relaxed">
+            *Indicative fiscal model based on Telangana MSME Policy (2024–29), T-PRIDE, and Industrial Policy 2.0 (2027–31). Mega projects (&gt;₹200 Cr FCI) qualify for bespoke <strong class="text-slate-200">Meet-or-Beat</strong> Cabinet sanctions.
+          </p>
+          <button onclick="openCallbackModal('Custom Fiscal Incentive Term Sheet')" class="shrink-0 px-4 py-2.5 rounded-xl font-bold text-xs bg-cyanRoyal-500 hover:bg-cyanRoyal-400 text-obsidian-950 transition-all no-print">
+            Lock Term Sheet &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 4-STAGE INVESTOR ONBOARDING ROADMAP & OFFICIAL PORTALS -->
+  <section id="roadmap" class="py-20 sm:py-28 bg-obsidian-900/60 border-t border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="font-mono text-xs font-bold uppercase tracking-widest text-cyanRoyal-400">SINGLE-WINDOW EXECUTION</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">
+          4-Stage Investor Onboarding Roadmap
+        </h2>
+        <p class="text-slate-300 mt-2 text-base">
+          From digital self-certification on TG-iPASS to plug-and-play industrial plot allotment via TGIIC—engineered for zero bureaucratic friction.
+        </p>
+      </div>
+
+      <!-- 4-Stage Interactive Timeline Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
+        <div class="glass-panel glass-panel-hover rounded-2xl p-6 relative">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono text-xs font-extrabold px-2.5 py-1 rounded-lg bg-saffron-500/20 text-saffron-400 border border-saffron-500/30">STAGE 01</span>
+            <span class="font-mono text-xs text-slate-400">Day 1</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Single-Window TG-iPASS Application</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">
+            Submit a unified Common Application Form online with self-certification—eliminating 30+ departmental visits and physical inspections.
+          </p>
+          <a href="https://ipass.telangana.gov.in" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-mono text-xs font-bold text-saffron-400 hover:underline">
+            <span>ipass.telangana.gov.in</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+        <div class="glass-panel glass-panel-hover rounded-2xl p-6 relative">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono text-xs font-extrabold px-2.5 py-1 rounded-lg bg-cyanRoyal-500/20 text-cyanRoyal-400 border border-cyanRoyal-500/30">STAGE 02</span>
+            <span class="font-mono text-xs text-slate-400">Days 2–7</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">TGIIC GIS Land Bank Selection</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">
+            Inspect real-time GIS industrial plots across 156+ TGIIC parks, Genome Valley, Zaheerabad NIMZ, and Bharat Future City with pre-cleared utilities.
+          </p>
+          <a href="https://tgiic.telangana.gov.in" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-mono text-xs font-bold text-cyanRoyal-400 hover:underline">
+            <span>tgiic.telangana.gov.in</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+        <div class="glass-panel glass-panel-hover rounded-2xl p-6 relative">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono text-xs font-extrabold px-2.5 py-1 rounded-lg bg-emeraldGrowth-500/20 text-emeraldGrowth-400 border border-emeraldGrowth-500/30">STAGE 03</span>
+            <span class="font-mono text-xs text-slate-400">Days 8–15</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Meet-or-Beat Incentive Sanction</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">
+            Statutory 15-day deemed approval certificate issued alongside tailored capital subsidies, SGST refunds, and power tariff rebates.
+          </p>
+          <a href="https://invest.telangana.gov.in" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-mono text-xs font-bold text-emeraldGrowth-400 hover:underline">
+            <span>invest.telangana.gov.in</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+        <div class="glass-panel glass-panel-hover rounded-2xl p-6 relative">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono text-xs font-extrabold px-2.5 py-1 rounded-lg bg-purple-500/20 text-purple-300 border border-purple-500/30">STAGE 04</span>
+            <span class="font-mono text-xs text-slate-400">Go-Live</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Plug-and-Play Commissioning</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">
+            Dedicated Chasing Cell officer assigned until commercial production, backed by TASK &amp; Young India Skills University talent pipelines.
+          </p>
+          <button onclick="openCallbackModal('Dedicated Chasing Cell Desk')" class="inline-flex items-center gap-1.5 font-mono text-xs font-bold text-purple-300 hover:underline">
+            <span>Assign Relationship Officer</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Direct TGIIC / Investment Desk Banner -->
+      <div class="glass-panel rounded-3xl p-8 sm:p-10 border border-saffron-500/30 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-wider text-saffron-400">DIRECT INVESTOR CONCIERGE</span>
+          <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-1">
+            Ready to Establish or Expand Operations in Telangana?
+          </h3>
+          <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-2xl">
+            Schedule a briefing with the TGIIC Land Allotment &amp; Industrial Policy 2.0 Facilitation Desk for GIS site maps and customized financial modeling.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3 shrink-0">
+          <button onclick="openCallbackModal('TGIIC Land Allotment & Site Visit')" class="px-6 py-3.5 rounded-xl font-bold text-sm text-obsidian-950 bg-gradient-to-r from-saffron-400 to-amber-500 hover:from-saffron-300 hover:to-amber-400 shadow-lg shadow-saffron-500/20 transition-all">
+            Request TGIIC Land / Desk Callback
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER FOR MUNAVATHSRIRAMULU.GITHUB.IO -->
+  <footer class="bg-obsidian-950 border-t border-slate-800/90 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-slate-800/80">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-saffron-500 to-emeraldGrowth-500 flex items-center justify-center font-display font-extrabold text-obsidian-950 text-sm">
+            TG
+          </div>
+          <div>
+            <span class="font-display font-bold text-white block">Invest in Telangana | Telangana Rising 2047</span>
+            <span class="font-mono text-xs text-slate-400">Sovereign Economic &amp; Industrial Policy 2.0 Intelligence Portal</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-5 font-mono text-xs text-slate-400">
+          <a href="https://invest.telangana.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-cyanRoyal-400 transition-colors">Invest Telangana</a>
+          <a href="https://ipass.telangana.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-cyanRoyal-400 transition-colors">TG-iPASS</a>
+          <a href="https://tgiic.telangana.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-cyanRoyal-400 transition-colors">TGIIC</a>
+          <a href="https://t-hub.co" target="_blank" rel="noopener noreferrer" class="hover:text-cyanRoyal-400 transition-colors">T-Hub</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>
+          Designed &amp; Maintained by <strong class="text-white">Munavath Sriramulu</strong> &bull; Hosted on GitHub Pages (<a href="https://munavathsriramulu.github.io" target="_blank" rel="noopener noreferrer" class="font-mono text-cyanRoyal-400 hover:underline">munavathsriramulu.github.io</a>)
+        </p>
+        <p class="font-mono text-[11px] text-slate-500">
+          Single-File Static Architecture &bull; Zero External Build Dependencies
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: SECTOR CLUSTER DEEP-DIVE BRIEF -->
+  <div id="sector-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/85 backdrop-blur-md">
+    <div class="glass-panel max-w-2xl w-full rounded-3xl p-6 sm:p-8 border border-slate-700 shadow-2xl relative">
+      <button onclick="closeSectorModal()" aria-label="Close Modal" class="absolute top-5 right-5 p-2 rounded-xl bg-obsidian-800 text-slate-300 hover:text-white">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div id="sector-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: REQUEST TGIIC LAND / INVESTMENT DESK CALLBACK -->
+  <div id="callback-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/85 backdrop-blur-md">
+    <div class="glass-panel max-w-lg w-full rounded-3xl p-6 sm:p-8 border border-saffron-500/40 shadow-2xl relative">
+      <button onclick="closeCallbackModal()" aria-label="Close Callback Modal" class="absolute top-5 right-5 p-2 rounded-xl bg-obsidian-800 text-slate-300 hover:text-white">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-saffron-400">INVESTOR FACILITATION DESK</span>
+      <h3 id="callback-modal-title" class="font-display font-extrabold text-2xl text-white mt-1">Request TGIIC Land / Desk Callback</h3>
+      <p class="text-xs sm:text-sm text-slate-300 mt-1.5 mb-5">
+        Register your project parameters to generate a priority desk reference ID and receive sector-specific TGIIC land &amp; incentive briefs.
+      </p>
+
+      <form id="callback-form" class="space-y-4">
+        <div>
+          <label class="block text-xs font-mono font-bold text-slate-300 mb-1">INVESTOR / ORGANIZATION NAME *</label>
+          <input type="text" id="cb-name" required placeholder="e.g., Apex Semiconductors Pvt Ltd" class="w-full rounded-xl bg-obsidian-950 border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-cyanRoyal-400" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-mono font-bold text-slate-300 mb-1">CORPORATE EMAIL *</label>
+            <input type="email" id="cb-email" required placeholder="invest@company.com" class="w-full rounded-xl bg-obsidian-950 border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-cyanRoyal-400" />
+          </div>
+          <div>
+            <label class="block text-xs font-mono font-bold text-slate-300 mb-1">ESTIMATED CAPEX (₹ CR)</label>
+            <input type="text" id="cb-capex" placeholder="e.g., ₹120 Cr" class="w-full rounded-xl bg-obsidian-950 border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-cyanRoyal-400" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-mono font-bold text-slate-300 mb-1">PREFERRED CLUSTER / ZONE</label>
+          <select id="cb-zone" class="w-full rounded-xl bg-obsidian-950 border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-cyanRoyal-400">
+            <option>Bharat Future City / AI City (PURE Zone)</option>
+            <option>Genome Valley / Pharma Villages (Life Sciences)</option>
+            <option>Adibatla / Nadergul Aerospace SEZ</option>
+            <option>Zaheerabad NIMZ / Fab City (EV &amp; Semicon)</option>
+            <option>Warangal / Karimnagar / Khammam (RARE Tier-2 Hub)</option>
+          </select>
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl font-bold text-sm text-obsidian-950 bg-gradient-to-r from-saffron-400 to-amber-500 hover:from-saffron-300 hover:to-amber-400 transition-all">
+          Generate Priority Desk Reference &rarr;
+        </button>
+      </form>
+
+      <div id="callback-success" class="hidden mt-4 p-4 rounded-2xl bg-emeraldGrowth-500/15 border border-emeraldGrowth-500/40 text-sm">
+        <div class="flex items-center gap-2 font-bold text-emeraldGrowth-400 mb-1">
+          <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+          <span>Priority Facilitation Reference Logged</span>
+        </div>
+        <p id="callback-ref-msg" class="text-xs text-slate-200 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION BANNER -->
+  <div id="toast-notification" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-obsidian-800 border border-cyanRoyal-400/50 text-xs font-mono text-white shadow-2xl">
+    <i data-lucide="check-circle" class="w-4 h-4 text-emeraldGrowth-400"></i>
+    <span id="toast-text">Copied to clipboard!</span>
+  </div>
+
+  <!-- EMBEDDED APPLICATION LOGIC -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Mobile Navigation Drawer
+    const mobileToggle = document.getElementById('mobile-menu-toggle');
+    const mobileNav = document.getElementById('mobile-nav');
+    mobileToggle.addEventListener('click', () => {
+      mobileNav.classList.toggle('hidden');
+    });
+    mobileNav.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => mobileNav.classList.add('hidden'));
+    });
+
+    // 1. Animated KPI Metric Counters
+    function animateCounters() {
+      document.querySelectorAll('.kpi-counter').forEach(el => {
+        const target = parseFloat(el.dataset.target);
+        const decimals = parseInt(el.dataset.decimals || '0', 10);
+        const duration = 1400;
+        const startTime = performance.now();
+
+        function update(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const easeOut = 1 - Math.pow(1 - progress, 3);
+          const current = target * easeOut;
+          el.textContent = decimals > 0 ? current.toFixed(decimals) : Math.round(current);
+          if (progress < 1) requestAnimationFrame(update);
+        }
+        requestAnimationFrame(update);
+      });
+    }
+    window.addEventListener('DOMContentLoaded', animateCounters);
+
+    // 2. Interactive GDP Trajectory Toggle
+    const trajectoryData = {
+      '2026': {
+        sgdp: '$200 B',
+        sgdpSub: '2026 Baseline Economy',
+        cgdp: '$90 B',
+        cgdpSub: 'Hyderabad Core Output',
+        narrative: '<strong class="text-saffron-400">2026 Baseline:</strong> Fastest-growing major Indian state economy anchored by IT exports, Pharma leadership, and launch of Industrial Policy 2.0.'
+      },
+      '2034': {
+        sgdp: '$1.00 T',
+        sgdpSub: '5x Decadal Expansion',
+        cgdp: '$260 B',
+        cgdpSub: 'ORR + Future City Surge',
+        narrative: '<strong class="text-cyanRoyal-400">2034 $1T Milestone:</strong> Operationalization of 340km RRR, Bharat Future City, 1 GW+ AI Data Centers, and Zaheerabad EV/Semiconductor manufacturing.'
+      },
+      '2047': {
+        sgdp: '$3.00 T',
+        sgdpSub: 'Centenary Target (15x)',
+        cgdp: '$600 B',
+        cgdpSub: 'From $90B in 2026',
+        narrative: '<strong class="text-emeraldGrowth-400">2047 Vision:</strong> Full integration of CURE-PURE-RARE corridors elevates Telangana to a $3T high-income global innovation &amp; green manufacturing economy.'
+      }
+    };
+
+    function setTrajectoryHorizon(year) {
+      const data = trajectoryData[year];
+      document.getElementById('readout-sgdp').textContent = data.sgdp;
+      document.getElementById('readout-sgdp-sub').textContent = data.sgdpSub;
+      document.getElementById('readout-cgdp').textContent = data.cgdp;
+      document.getElementById('readout-cgdp-sub').textContent = data.cgdpSub;
+      document.getElementById('readout-narrative').innerHTML = data.narrative;
+
+      document.querySelectorAll('.horizon-btn').forEach(btn => {
+        btn.classList.remove('active', 'bg-cyanRoyal-500/20', 'text-cyanRoyal-400', 'border', 'border-cyanRoyal-500/40');
+        btn.classList.add('text-slate-400');
+      });
+      const activeBtn = document.getElementById(`btn-horizon-${year}`);
+      activeBtn.classList.add('active', 'bg-cyanRoyal-500/20', 'text-cyanRoyal-400', 'border', 'border-cyanRoyal-500/40');
+      activeBtn.classList.remove('text-slate-400');
+
+      // Highlight active SVG node
+      ['2026', '2034', '2047'].forEach(y => {
+        const node = document.getElementById(`node-${y}`);
+        node.setAttribute('r', y === year ? '8.5' : '5.5');
+      });
+    }
+
+    // 3. Interactive CURE - PURE - RARE Spatial Masterplan Logic
+    const spatialZones = {
+      cure: {
+        code: 'ZONE 01 • CURE',
+        badgeStyle: 'bg-cyanRoyal-500/20 text-cyanRoyal-400 border-cyanRoyal-500/40',
+        title: 'Core Urban Region Economy (Inside 160km ORR)',
+        tagline: 'Services-Only Global Capital • $600B C-GDP Trajectory',
+        summary: 'Designated as a zero-pollution, high-value global services and DeepTech command center. Polluting industries are systematically relocated outside the ORR while CURE scales Global Capability Centers (GCCs), AI R&D, FinTech, and clean urban transit.',
+        clusters: [
+          'HITEC City, Financial District, Kokapet Neopolis & Knowledge City',
+          '350+ Global Capability Centers (BFSI, Semiconductor Design, Cloud AI)',
+          'Hyderabad Metro Phase II & Net-Zero Commercial Green Towers'
+        ],
+        metrics: [
+          { label: 'Perimeter', val: '160 km ORR' },
+          { label: '2047 C-GDP', val: '$600 Billion' },
+          { label: 'Focus', val: '100% Clean Services' }
+        ]
+      },
+      pure: {
+        code: 'ZONE 02 • PURE',
+        badgeStyle: 'bg-saffron-500/20 text-saffron-400 border-saffron-500/40',
+        title: 'Peri-Urban Region Economy (Between ORR & 340km RRR)',
+        tagline: 'China+1 Manufacturing Heartland & Bharat Future City',
+        summary: 'Telangana’s premier industrial and futuristic smart-city belt—anchored by the 765 sq. km net-zero Bharat Future City, connected via the 41.5-km Ratan Tata Radial Road, Genome Valley, NIMZ Zaheerabad, and Aerospace SEZs.',
+        clusters: [
+          'Bharat Future City (30,000 Acres Net-Zero City & 200-Acre AI City)',
+          'Genome Valley (Shamirpet), Sultanpur MedTech & Green Pharma Villages',
+          'NIMZ Zaheerabad (12,635 Acres EV/Auto), Fab City & Adibatla Aerospace SEZ'
+        ],
+        metrics: [
+          { label: 'Orbital Spine', val: '340 km RRR' },
+          { label: 'Future City', val: '~765 Sq. Km' },
+          { label: 'Radial Link', val: '41.5 km Expressway' }
+        ]
+      },
+      rare: {
+        code: 'ZONE 03 • RARE',
+        badgeStyle: 'bg-emeraldGrowth-500/20 text-emeraldGrowth-400 border-emeraldGrowth-500/40',
+        title: 'Rural & Agri Region Economy (Beyond RRR to State Borders)',
+        tagline: 'Tier-2 Industrial Hubs, Food Processing & 20 GW Green Energy',
+        summary: 'Decentralizing high-tech jobs and agro-industrial value chains across Warangal, Karimnagar, Khammam, and Nizamabad—backed by regional IT towers, mega textile parks, food processing zones, and pumped-storage clean energy hubs.',
+        clusters: [
+          'Warangal (Kakatiya Mega Textile Park, Kazipet Rail Unit & Mamnoor Airport)',
+          'Karimnagar, Khammam & Nizamabad Regional IT Towers & Spice/Food Parks',
+          '20 GW Clean & Green Energy Policy Solar & Pumped Storage Corridors'
+        ],
+        metrics: [
+          { label: 'Green Target', val: '20 GW by 2030' },
+          { label: 'Subsidy Boost', val: '+5% to +10% Cap' },
+          { label: 'Coverage', val: 'All Tier-2/3 Hubs' }
+        ]
+      }
+    };
+
+    function selectSpatialZone(key) {
+      const z = spatialZones[key];
+      const container = document.getElementById('spatial-detail-card');
+
+      // Update Pills
+      document.querySelectorAll('.spatial-pill').forEach(p => {
+        p.className = 'spatial-pill px-4 py-2.5 rounded-xl font-mono text-xs font-bold bg-obsidian-800 text-slate-300 border border-slate-700 transition-all';
+      });
+      const activePill = document.getElementById(`pill-${key}`);
+      if (key === 'cure') activePill.className = 'spatial-pill px-4 py-2.5 rounded-xl font-mono text-xs font-bold bg-cyanRoyal-500/20 text-cyanRoyal-400 border border-cyanRoyal-400 transition-all';
+      if (key === 'pure') activePill.className = 'spatial-pill px-4 py-2.5 rounded-xl font-mono text-xs font-bold bg-saffron-500/20 text-saffron-400 border border-saffron-400 transition-all';
+      if (key === 'rare') activePill.className = 'spatial-pill px-4 py-2.5 rounded-xl font-mono text-xs font-bold bg-emeraldGrowth-500/20 text-emeraldGrowth-400 border border-emeraldGrowth-400 transition-all';
+
+      // Update SVG Ring Stroke Emphasis
+      document.getElementById('svg-ring-cure').setAttribute('stroke-width', key === 'cure' ? '4.5' : '2');
+      document.getElementById('svg-ring-pure').setAttribute('stroke-width', key === 'pure' ? '4.5' : '2');
+      document.getElementById('svg-ring-rare').setAttribute('stroke-width', key === 'rare' ? '4' : '1.5');
+
+      container.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <span class="px-3 py-1 rounded-lg font-mono text-xs font-extrabold border ${z.badgeStyle}">${z.code}</span>
+          <span class="font-mono text-xs text-slate-400">${z.tagline}</span>
+        </div>
+        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-3">${z.title}</h3>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">${z.summary}</p>
+
+        <div class="grid grid-cols-3 gap-3 mb-6">
+          ${z.metrics.map(m => `
+            <div class="p-3.5 rounded-2xl bg-obsidian-950/85 border border-slate-800">
+              <span class="block font-mono text-[10px] uppercase text-slate-400">${m.label}</span>
+              <span class="font-mono text-sm sm:text-base font-extrabold text-white mt-0.5 block">${m.val}</span>
+            </div>
+          `).join('')}
+        </div>
+
+        <div class="space-y-2.5">
+          <span class="font-mono text-xs font-bold uppercase tracking-wider text-slate-400 block">ANCHOR CLUSTERS &amp; INFRASTRUCTURE</span>
+          ${z.clusters.map(c => `
+            <div class="flex items-start gap-2.5 p-3 rounded-xl bg-obsidian-950/60 border border-slate-800/80 text-xs sm:text-sm text-slate-200">
+              <span class="text-emeraldGrowth-400 font-bold mt-0.5">▸</span>
+              <span>${c}</span>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+    selectSpatialZone('cure');
+
+    // 4. Priority Sectors & Mega-Cluster Explorer Data & Modals
+    const sectorClusters = [
+      {
+        id: 'ai-gcc',
+        cat: 'it',
+        badge: 'IT, AI & GCCs',
+        badgeColor: 'text-cyanRoyal-400 bg-cyanRoyal-500/15 border-cyanRoyal-500/30',
+        title: 'AI City, Hyperscale Data Centers & GCCs',
+        anchor: 'Amazon ₹60,000 Cr Digital/AI Infra • 350+ GCCs',
+        location: 'Financial District & 200-Acre AI City (Future City)',
+        summary: 'India’s #1 destination for new Global Capability Centers and 1 GW+ hyperscale AI data center infrastructure powered by dedicated green energy corridors.',
+        deepDive: {
+          incentives: '100% Stamp Duty & Registration refund, customized power tariff rebates for hyperscale data centers, and plug-and-play T-Hub / AI City incubation.',
+          ecosystem: 'Backed by Microsoft, Google, Amazon (₹60,000 Cr cloud/AI expansion), Apple, NVIDIA, and 1 Million+ tech workforce.'
+        }
+      },
+      {
+        id: 'lifesciences',
+        cat: 'lifesciences',
+        badge: 'Life Sciences & MedTech',
+        badgeColor: 'text-emeraldGrowth-400 bg-emeraldGrowth-500/15 border-emeraldGrowth-500/30',
+        title: 'Genome Valley, BioAsia & Green Pharma Villages',
+        anchor: 'BioAsia $3B+ Investment Deals • 1/3rd Global Vaccines',
+        location: 'Shamirpet, Sultanpur MedTech Park & Mucherla',
+        summary: 'Asia’s largest life sciences R&D cluster accounting for 40% of India’s bulk drug production and 33% of global vaccine output.',
+        deepDive: {
+          incentives: 'Zero-liquid-discharge Common Effluent Treatment Plants (CETPs), 25%–35% capital subsidy for MedTech MSMEs, and fast-track regulatory sandboxes.',
+          ecosystem: 'Houses 200+ global biopharma leaders (Novartis, Lonza, Bharat Biotech, Biological E) and India’s largest Medical Devices Park at Sultanpur.'
+        }
+      },
+      {
+        id: 'aerospace',
+        cat: 'aerospace',
+        badge: 'Aerospace & Defence',
+        badgeColor: 'text-sky-400 bg-sky-500/15 border-sky-500/30',
+        title: 'Adibatla Aerospace SEZ & Raksha Expo Hub',
+        anchor: 'Raksha Expo 2026 • 2,000+ Defence & Aero MSMEs',
+        location: 'Adibatla, Nadergul, Ibrahimpatnam & Eliminedu',
+        summary: 'Two-time Best Aerospace State winner with end-to-end MRO, aero-engine precision manufacturing, UAV testing corridors, and missile systems.',
+        deepDive: {
+          incentives: 'Dedicated Aerospace & Defence Policy incentives, common testing facilities, and preferential TGIIC SEZ land allotment near RGIA Cargo Airport.',
+          ecosystem: 'Global OEM joint ventures including Tata-Boeing, Tata-Lockheed Martin, Safran Aircraft Engines, GE Aviation, and DRDO/BDL labs.'
+        }
+      },
+      {
+        id: 'ev-semi',
+        cat: 'ev',
+        badge: 'EV, Electronics & Semi',
+        badgeColor: 'text-saffron-400 bg-saffron-500/15 border-saffron-500/30',
+        title: 'Zaheerabad NIMZ, Fab City & Mobility Valley',
+        anchor: '12,635-Acre NIMZ • EV Gigafactories & OSAT Semi',
+        location: 'Zaheerabad, Maheshwaram & Raviryala EMC',
+        summary: 'Integrated China+1 manufacturing corridor for electric vehicles, lithium-ion cell gigafactories, OSAT semiconductor packaging, and consumer electronics.',
+        deepDive: {
+          incentives: 'Meet-or-Beat capital grants matching India Semiconductor Mission (ISM), 100% SGST reimbursement, and ₹1.50/unit industrial power rebate.',
+          ecosystem: 'Anchored by Hyundai/Kia EV suppliers, Foxconn, Kaynes Semicon, Amara Raja Gigafactory, and two Electronics Manufacturing Clusters (EMCs).'
+        }
+      },
+      {
+        id: 'clean-energy',
+        cat: 'energy',
+        badge: 'Clean Energy & Infra',
+        badgeColor: 'text-teal-400 bg-teal-500/15 border-teal-500/30',
+        title: '20 GW Green Power Policy & Pumped Storage',
+        anchor: '20,000 MW Renewable Goal • Green Hydrogen Hubs',
+        location: 'Statewide Solar, Wind-Hybrid & Hydro Pumped Storage',
+        summary: 'Telangana Clean & Green Energy Policy driving 20 GW renewable capacity by 2030, grid-scale Battery Energy Storage (BESS), and green hydrogen.',
+        deepDive: {
+          incentives: '100% electricity duty exemption, 100% wheeling & transmission charge rebates for green hydrogen & BESS projects, and single-window grid connectivity.',
+          ecosystem: 'Supports round-the-clock green power open access for hyperscale AI data centers and net-zero factories in Bharat Future City.'
+        }
+      },
+      {
+        id: 'agro-textile',
+        cat: 'energy',
+        badge: 'Clean Energy & Infra',
+        badgeColor: 'text-amber-300 bg-amber-500/15 border-amber-500/30',
+        title: 'Kakatiya Mega Textile Park & Agro-Food Zones',
+        anchor: '1,200-Acre Fibre-to-Fabric Park • Tier-2 Export Hubs',
+        location: 'Warangal, Nizamabad, Karimnagar & Siddipet',
+        summary: 'India’s largest integrated textile park alongside 10,000+ acres of Special Food Processing Zones connecting RARE agricultural belts to global exports.',
+        deepDive: {
+          incentives: 'Enhanced RARE zone capital subsidy (+5% to +10% booster), interest subvention (Pavala Vaddi), and plug-and-play cold-chain logistics.',
+          ecosystem: 'Anchored by Youngone Corp, Kitex Garments, Kazipet Rail Manufacturing Unit, and upcoming Mamnoor Regional Airport in Warangal.'
+        }
+      }
+    ];
+
+    function renderSectorCards(filter = 'all') {
+      const grid = document.getElementById('sector-cards-grid');
+      const items = filter === 'all' ? sectorClusters : sectorClusters.filter(item => item.cat === filter);
+
+      grid.innerHTML = items.map(item => `
+        <div class="glass-panel glass-panel-hover rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg font-mono text-[11px] font-bold border ${item.badgeColor}">${item.badge}</span>
+              <span class="font-mono text-[11px] text-slate-400">Policy 2.0</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white leading-snug mb-2">${item.title}</h3>
+            <p class="font-mono text-xs text-saffron-400 mb-3">${item.anchor}</p>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">${item.summary}</p>
+          </div>
+          <div class="pt-4 border-t border-slate-800/90 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono text-slate-400 truncate">📍 ${item.location}</span>
+            <button onclick="openSectorModal('${item.id}')" class="shrink-0 font-mono text-xs font-bold text-cyanRoyal-400 hover:text-white flex items-center gap-1">
+              <span>Deep Dive</span>
+              <span>&rarr;</span>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+    renderSectorCards('all');
+
+    document.querySelectorAll('.sector-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.sector-pill').forEach(b => {
+          b.className = 'sector-pill px-3.5 py-2 rounded-xl font-mono text-xs font-bold bg-obsidian-800 text-slate-300 border border-slate-700 transition-all';
+        });
+        btn.className = 'sector-pill active px-3.5 py-2 rounded-xl font-mono text-xs font-bold bg-saffron-500 text-obsidian-950 transition-all';
+        renderSectorCards(btn.dataset.cat);
+      });
+    });
+
+    function openSectorModal(id) {
+      const item = sectorClusters.find(s => s.id === id);
+      if (!item) return;
+      const modal = document.getElementById('sector-modal');
+      document.getElementById('sector-modal-body').innerHTML = `
+        <span class="px-3 py-1 rounded-lg font-mono text-xs font-bold border ${item.badgeColor}">${item.badge}</span>
+        <h3 class="font-display font-extrabold text-2xl text-white mt-3">${item.title}</h3>
+        <p class="font-mono text-xs text-saffron-400 mt-1 mb-4">${item.anchor} &bull; ${item.location}</p>
+        <p class="text-sm text-slate-200 leading-relaxed mb-5">${item.summary}</p>
+        <div class="space-y-3 mb-6">
+          <div class="p-4 rounded-2xl bg-obsidian-950/90 border border-slate-800">
+            <span class="font-mono text-xs font-bold text-emeraldGrowth-400 block mb-1">FISCAL INCENTIVES &amp; POLICY 2.0 SUPPORT</span>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">${item.deepDive.incentives}</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-obsidian-950/90 border border-slate-800">
+            <span class="font-mono text-xs font-bold text-cyanRoyal-400 block mb-1">ANCHOR ECOSYSTEM &amp; INFRASTRUCTURE</span>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">${item.deepDive.ecosystem}</p>
+          </div>
+        </div>
+        <button onclick="closeSectorModal(); openCallbackModal('${item.title.replace(/'/g, '')}')" class="w-full py-3 rounded-xl font-bold text-sm text-obsidian-950 bg-gradient-to-r from-saffron-400 to-amber-500">
+          Request Sector Land &amp; Incentive Brief &rarr;
+        </button>
+      `;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeSectorModal() {
+      const modal = document.getElementById('sector-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // 5. Interactive TG-iPASS & Industrial Policy 2.0 ROI & Subsidy Calculator
+    const fciSlider = document.getElementById('fci-slider');
+    const fciNumber = document.getElementById('fci-number');
+    const simSector = document.getElementById('sim-sector');
+    const simZone = document.getElementById('sim-zone');
+    let activeOwner = 'general';
+
+    document.querySelectorAll('.owner-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.owner-btn').forEach(b => {
+          b.classList.remove('active', 'border-cyanRoyal-400', 'bg-cyanRoyal-500/15');
+          b.classList.add('border-slate-700', 'bg-obsidian-950');
+        });
+        btn.classList.add('active', 'border-cyanRoyal-400', 'bg-cyanRoyal-500/15');
+        btn.classList.remove('border-slate-700', 'bg-obsidian-950');
+        activeOwner = btn.dataset.owner;
+        runSimulator();
+      });
+    });
+
+    fciSlider.addEventListener('input', e => {
+      fciNumber.value = e.target.value;
+      runSimulator();
+    });
+
+    fciNumber.addEventListener('input', e => {
+      let v = parseFloat(e.target.value);
+      if (isNaN(v) || v < 1) v = 1;
+      if (v > 10000) v = 10000;
+      fciSlider.value = Math.min(v, 1000);
+      runSimulator();
+    });
+
+    simSector.addEventListener('change', runSimulator);
+    simZone.addEventListener('change', runSimulator);
+
+    function fmtCr(val) {
+      return '₹' + val.toFixed(2) + ' Cr';
+    }
+
+    let latestSimulationSummary = '';
+
+    function runSimulator() {
+      const fci = Math.max(1, parseFloat(fciNumber.value) || 50);
+      const sector = simSector.value;
+      const zone = simZone.value;
+
+      // Project Scale & TG-iPASS Timeline
+      const tierBadge = document.getElementById('sim-tier-badge');
+      const approvalSla = document.getElementById('sim-approval-sla');
+      if (fci <= 50) {
+        tierBadge.textContent = `MSME ENTERPRISE (₹${fci} Cr FCI)`;
+        approvalSla.textContent = '15 Days Deemed';
+      } else if (fci <= 200) {
+        tierBadge.textContent = `LARGE ENTERPRISE (₹${fci} Cr FCI)`;
+        approvalSla.textContent = '15 Days Deemed';
+      } else {
+        tierBadge.textContent = `MEGA PROJECT (₹${fci} Cr FCI)`;
+        approvalSla.textContent = '15 Days Fast-Track';
+      }
+
+      // Base Capital Subsidy Rate
+      let capRate = 0.25;
+      if (activeOwner === 'women') capRate = 0.35;
+      if (activeOwner === 'scst') capRate = 0.45;
+
+      // Priority Manufacturing Sector Booster (+5%)
+      if (['ev', 'lifesciences', 'aerospace'].includes(sector)) {
+        capRate += 0.05;
+      }
+
+      // RARE Rural/Tier-2 Zone Booster (+5%)
+      if (zone === 'rare') {
+        capRate += 0.05;
+      }
+      capRate = Math.min(capRate, 0.50);
+
+      // Capital Subsidy Calculation (with slab caps for MSME vs Mega Meet-or-Beat)
+      let capSubsidy = 0;
+      if (fci <= 50) {
+        const capCeiling = activeOwner === 'scst' ? 6.0 : activeOwner === 'women' ? 4.5 : 3.5;
+        capSubsidy = Math.min(fci * capRate, capCeiling);
+      } else if (fci <= 200) {
+        capSubsidy = Math.min(fci * (capRate * 0.65), 25.0);
+      } else {
+        // Mega Project Meet-or-Beat Tailor-Made Package (~18% effective capital grant)
+        capSubsidy = fci * 0.18;
+      }
+
+      // Net SGST Reimbursement (75% to 100% over 5-7 years)
+      const sgstFactor = (fci <= 50 || zone === 'rare') ? 0.32 : 0.26;
+      const sgstSub = fci * sgstFactor;
+
+      // 100% Stamp Duty & Land Registration Reimbursement (~3.5% of FCI)
+      const stampSub = fci * 0.035;
+
+      // Power Tariff Subvention (₹1.00 - ₹1.50 / unit over 5 years)
+      const powerSub = Math.min(fci * 0.04, 35.0);
+
+      const totalBenefit = capSubsidy + sgstSub + stampSub + powerSub;
+      const roiPct = ((totalBenefit / fci) * 100).toFixed(1);
+
+      // Update UI Readouts
+      document.getElementById('sim-total-benefit').textContent = fmtCr(totalBenefit);
+      document.getElementById('sim-roi-pct').textContent = `(${roiPct}% of FCI)`;
+      document.getElementById('lbl-cap-rate').textContent = `(${Math.round(capRate * 100)}% Slab)`;
+      document.getElementById('val-cap-sub').textContent = fmtCr(capSubsidy);
+      document.getElementById('val-sgst-sub').textContent = fmtCr(sgstSub);
+      document.getElementById('val-stamp-sub').textContent = fmtCr(stampSub);
+      document.getElementById('val-power-sub').textContent = fmtCr(powerSub);
+
+      // Update Progress Bars proportionally
+      const maxBar = Math.max(totalBenefit, 1);
+      document.getElementById('bar-cap-sub').style.width = `${Math.max(8, (capSubsidy / maxBar) * 100)}%`;
+      document.getElementById('bar-sgst-sub').style.width = `${Math.max(10, (sgstSub / maxBar) * 100)}%`;
+      document.getElementById('bar-stamp-sub').style.width = `${Math.max(6, (stampSub / maxBar) * 100)}%`;
+      document.getElementById('bar-power-sub').style.width = `${Math.max(6, (powerSub / maxBar) * 100)}%`;
+
+      latestSimulationSummary = [
+        'INVEST IN TELANGANA | TELANGANA RISING 2047 — FISCAL INCENTIVE SUMMARY',
+        `Fixed Capital Investment (FCI): ₹${fci} Cr`,
+        `Sector: ${simSector.options[simSector.selectedIndex].text}`,
+        `Spatial Zone: ${simZone.options[simZone.selectedIndex].text}`,
+        `TG-iPASS Statutory Approval SLA: ${approvalSla.textContent}`,
+        `----------------------------------------------------------`,
+        `1. Capital Investment Subsidy: ${fmtCr(capSubsidy)}`,
+        `2. Net SGST Reimbursement (5-7 Yrs): ${fmtCr(sgstSub)}`,
+        `3. 100% Stamp Duty Reimbursement: ${fmtCr(stampSub)}`,
+        `4. Power Tariff Subvention: ${fmtCr(powerSub)}`,
+        `CUMULATIVE PROJECTED BENEFIT: ${fmtCr(totalBenefit)} (${roiPct}% of FCI)`
+      ].join('\n');
+    }
+    runSimulator();
+
+    // Clipboard Copy Helper (iFrame & GitHub Pages safe)
+    function copySummaryToClipboard() {
+      const textarea = document.createElement('textarea');
+      textarea.value = latestSimulationSummary;
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast('Investment ROI Summary copied to clipboard!');
+      } catch (err) {
+        showToast('Press Ctrl+C to copy summary.');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast-notification');
+      document.getElementById('toast-text').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3200);
+    }
+
+    // 6. Investor Callback / Dossier Modal Logic
+    function openCallbackModal(contextTitle) {
+      const modal = document.getElementById('callback-modal');
+      document.getElementById('callback-modal-title').textContent = contextTitle;
+      document.getElementById('callback-success').classList.add('hidden');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCallbackModal() {
+      const modal = document.getElementById('callback-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('callback-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const org = document.getElementById('cb-name').value.trim();
+      const zone = document.getElementById('cb-zone').value;
+      const refId = 'TG-2047-' + Math.floor(100000 + Math.random() * 900000);
+      const successBox = document.getElementById('callback-success');
+      document.getElementById('callback-ref-msg').innerHTML = `
+        Reference ID: <strong class="font-mono text-saffron-400">${refId}</strong><br/>
+        Organization: <strong>${org}</strong> &bull; Target Cluster: <strong>${zone}</strong>.<br/>
+        Proceed directly to <a href="https://ipass.telangana.gov.in" target="_blank" rel="noopener noreferrer" class="underline text-cyanRoyal-400">TG-iPASS</a> or <a href="https://tgiic.telangana.gov.in" target="_blank" rel="noopener noreferrer" class="underline text-cyanRoyal-400">TGIIC GIS Portal</a> using this desk reference.
+      `;
+      successBox.classList.remove('hidden');
+      showToast(`Desk Reference ${refId} generated!`);
+    });
+  </script>
+</body>
+</html>
